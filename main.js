@@ -76,6 +76,7 @@ const x = arr.map((ele) => {
 console.log(x);
 
 
+
 //Qs8     Write a function that checks if a number is divisible by 3 and 5.
 function divisible (num){
     if (num % 3 == 0 && num % 5 ==0){
@@ -86,6 +87,7 @@ function divisible (num){
     }
 }
 divisible(15) 
+
 
 
 //Qs9     Write a function using arrow syntax to return the square of a number
